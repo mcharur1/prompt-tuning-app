@@ -21,10 +21,13 @@ This is the prompt-tuning companion to the **regional-reference-extraction** pro
 
 The workbench lets you edit a country's prompt, test it against a hand-coded gold standard, review every disagreement, and save a version as official with a note on what changed. Each saved version is traceable to the exact score it achieved.
 
-Reference categories:
+Reference categories (the same definitions for every country):
 
-- **C_1**: place names and place-derived adjectives (demonyms).
-- **C_2 / C_3**: institutions and organizations, as defined in each country's prompt.
+| Category | What it covers |
+|---|---|
+| **C_1** | Location references: a region, country, continent, landmark, national park, etc. |
+| **C_2** | All other institutions: schools, committees, and anything that employs people long term. |
+| **C_3** | Institutions run (even partially) by the government, political parties, and parliamentary procedural references (for example *Member for Ontario*). |
 
 Countries supported: Australia, Canada, Switzerland, Spain, Mexico, Portugal, Turkey, United States (`aus`, `can`, `che`, `esp`, `mex`, `por`, `tur`, `usa`).
 
